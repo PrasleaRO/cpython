@@ -114,3 +114,8 @@ Tools/ssl/win32
 .vscode/
 gmon.out
 .mypy_cache/
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-error.log*
